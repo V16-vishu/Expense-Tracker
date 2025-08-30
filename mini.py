@@ -40,7 +40,7 @@ def add_expense(expenses):
     expense = {"amount": amount, "category": category, "date": date}
     expenses.append(expense)
     save_expenses(expenses)
-    print("✅ Expense added successfully!")
+    print("Expense added successfully!")
 
 def view_summary(expenses):
     """View summaries of expenses."""
